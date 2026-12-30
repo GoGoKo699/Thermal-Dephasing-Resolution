@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "citation": "Goold et al., The role of quantum information in thermodynamics, v3",
+    "url": "https://arxiv.org/abs/1505.07835v3",
+    "context": "sections II and III.A.2, gives the Gibbs-state and energy-conservation framework."
+  },
+  {
+    "id": "R2",
+    "citation": "Boes et al., Catalytic quantum randomness",
+    "url": "https://arxiv.org/abs/1804.03027",
+    "context": "establishes the role of a uniform catalyst in dephasing. The controlled orthogonal operators used here are its elementary Pauli instance."
+  },
+  {
+    "id": "R3",
+    "citation": "Lie and Jeong, Correlational Resource Theory of Catalytic Quantum Randomness under Conservation Law",
+    "url": "https://arxiv.org/abs/2104.00300",
+    "context": "identify a degeneracy contribution to catalytic entropy. Here the disorder almost surely removes exact degeneracies. Near resonances under a bounded commutator and the operating error determine the effective contribution."
+  },
+  {
+    "id": "R4",
+    "citation": "Douglas, Bath dimension and initial entropy for closed repeated use of a quantum channel",
+    "url": "https://arxiv.org/abs/2609.18267",
+    "context": "studies unrestricted bath design and a repeated unitary. [Quantum-Bath-Reliability](https://github.com/GoGoKo699/Quantum-Bath-Reliability) studies pure baths. We fix the spin bath and allow a prescribed gate schedule with an energy restriction. We impose no exact catalytic return."
+  },
+  {
+    "id": "R5",
+    "citation": "Quantum-Bath-Reliability",
+    "url": "https://github.com/GoGoKo699/Quantum-Bath-Reliability",
+    "context": "studies pure baths. We fix the spin bath and allow a prescribed gate schedule with an energy restriction. We impose no exact catalytic return."
+  }
+]
