@@ -1,0 +1,12 @@
+# How accurately must a thermal bath conserve energy?
+
+A bank of disordered thermal spins can supply up to two independent dephasing calls per bit of entropy. Tightening energy conservation gradually removes the second call. For an allowed mismatch 2^(−am) divided by m³ on m spins the limiting calls per spin are h + max(h−a, 0), where h is the entropy per spin. This transition occurs even though the exact spectrum is almost surely nondegenerate.
+
+- Question, hypotheses and conventions: science/model.md
+- Argument and limits: science/result.md
+- Attribution and earlier results: references/README.md
+- Entry from the literature: learning/BRIDGE.md
+- Dependencies and study questions: learning/MILESTONES.md
+- Reproduction: verification/README.md and verification/verify.py
+
+First follow a Bell pair through complete dephasing. Then ask which pairs of initial and final reservoir labels could carry its lost coherence. A single thermal label and a coherent pair of labels have different capacities.
