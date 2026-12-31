@@ -4,6 +4,10 @@ A bank of disordered thermal spins can supply up to two independent dephasing ca
 
 [Physical setting and result](science/model.md) · [Derivation](science/result.md) · [Related work](references/README.md)
 
+## [Biased phase histories in a thermal bath](science/biased-histories.md)
+
+At half-entropy energy resolution, the optimal adaptive simulation error for biased phase flips equals the largest one-sided gap between the bath and history information distributions, up to vanishing error. The [joint analysis](science/biased-histories.md) connects this model with [Quantum-Bath-Reliability](https://github.com/GoGoKo699/Quantum-Bath-Reliability).
+
 ## How to study the result
 
 First follow a Bell pair through complete dephasing. Then ask which pairs of initial and final reservoir labels could carry its lost coherence. A single thermal label and a coherent pair of labels have different capacities.
