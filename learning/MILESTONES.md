@@ -41,3 +41,7 @@ Use the [proof](../science/result.md) and [finite examples](../verification/READ
 28. **Which bound wins?** Compare the largest probability with the number of bins.
 29. **What sets the transition?** Invert the piecewise linear entropy law.
 30. **Where does the extra capacity go?** Relate the crossover to the typical level spacing.
+
+## Applying the final milestone to [biased phase histories in a thermal bath](../science/biased-histories.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 5](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) (Cambridge, 2018) for entropy, relative entropy and the cost of compressing a distribution. Count ordered near-energy pairs at a variable threshold. Check why the bath’s realized entropy must enter the tolerance. Compare your calculation with the [finite check](../verification/check_biased_histories.py).
